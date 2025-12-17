@@ -1,0 +1,100 @@
+header, nav, main, footer { display: block; }
+/* This is the title. */
+body { background-color: #ffffff;
+		background-repeat: no-repeat;
+		background-size: cover;
+       font-family: Century Gothic, Arial, sans-serif;
+	   background-image: url(..images/canyonsvalley.png);
+}
+#wrapper { width: 960px;
+           margin: auto;
+		   background-color: #97D6DA;
+		   color: #330000;
+		   box-shadow: 5px 5px 5px #000000;
+}
+h1 { background-image: url(images/logo.gif);
+     background-repeat: no-repeat;
+     background-color: #97D6DA;
+	 height: 110px;
+	 font-family: Perpetua, serif;
+	 font-size: 4.5em;
+     padding-left: 220px;
+	 padding-top: 20px;
+	 text-shadow: 3px 3px 3px #90745D;
+	 margin-bottom: 0;
+}
+nav { padding-top: 10px;
+      float: left;
+      width: 200px; 
+}
+nav ul { list-style-type: none; 
+       padding-left: 20px;
+	 }
+nav li { padding-bottom: 5px;
+       font-weight: bold;
+}
+nav a { text-decoration: none; }
+nav a:link { color: #330000; }
+nav a:visited{ color: #90745D; }
+nav a:hover { color: #3F4632; }
+
+/*This is where I put the styles for 
+	the description of the bed and breakfast */
+	
+main { background-color: #FFFFff;
+          margin-left: 200px;
+          padding: 1px 20px 20px 20px;   
+		  min-height: 300px;
+}
+main img { float: none;
+              padding: 20px;
+			 
+}
+
+table {
+	width: 90%;
+	margin: auto;
+	border-spacing: 0;
+}
+
+th, td {padding: 10px;}
+
+tr:nth-of-type(odd) { background-color: #97d6da;
+}
+
+form {
+		width: 40%;
+		display: grid;
+		grid-gap: 1em;
+		grid-template-columns: 6em 1fr;
+	}
+	#flow {
+		display: flex;
+		flex-direction: row;
+	}
+	
+.img-theloft {
+	width: 300px;
+}
+
+.img-grandsuite {
+	width: 300px;
+}
+
+.img-italy {
+	width: 300px;
+}
+
+.img-spa {
+	width: 300px;
+}
+
+
+footer { background-color: #97D6DA;
+       margin-left: 0px;
+       padding: 10px;
+       text-align: center;
+	   font-size: small;
+	   font-style: italic;
+}
+	  
